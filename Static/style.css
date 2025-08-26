@@ -1,0 +1,152 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Corpo da página com fundo degradê cyberpunk */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a23, #1f0033);
+  font-family: 'Fira Mono', monospace, Courier, monospace;
+  color: #d8b9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  user-select: none;
+}
+
+/* Container principal com sombra neon */
+.container {
+  background: rgba(18, 2, 34, 0.9);
+  border: 3px solid transparent;
+  border-image: linear-gradient(45deg, #ff00ff, #00ffe7, #ff0099) 1;
+  border-radius: 16px;
+  padding: 40px 30px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow:
+    0 0 15px #ff00ff,
+    0 0 30px #00ffe7,
+    0 0 40px #ff0099;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animação de brilho pulsante na borda */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 10px #ff00ff,
+      0 0 20px #00ffe7,
+      0 0 30px #ff0099;
+  }
+  50% {
+    box-shadow:
+      0 0 20px #ff00ff,
+      0 0 40px #00ffe7,
+      0 0 60px #ff0099;
+  }
+}
+
+.container {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Título com efeito neon */
+h1 {
+  font-size: 2.8rem;
+  text-align: center;
+  color: #d763ff;
+  text-shadow:
+    0 0 6px #d763ff,
+    0 0 12px #c215ff;
+  margin-bottom: 35px;
+  letter-spacing: 2px;
+}
+
+/* Formulário alinhado verticalmente */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label estilizado */
+label {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #ff62a6;
+  text-shadow: 0 0 4px #ff62a6;
+}
+
+/* Campo de texto com estilo moderno */
+input[type="text"] {
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #230032;
+  color: #e1c4f7;
+  font-size: 1.15rem;
+  font-weight: 500;
+  box-shadow:
+    inset 0 0 6px #ff00f7,
+    0 0 5px #ff00f7;
+  outline: none;
+  transition: background-color 0.3s ease;
+  margin-bottom: 28px;
+}
+
+/* Campo de texto ao focar */
+input[type="text"]:focus {
+  background-color: #3a005b;
+  box-shadow:
+    inset 0 0 8px #ff00f7,
+    0 0 8px #ff00f7;
+}
+
+/* Botão futurista */
+button {
+  background: linear-gradient(45deg, #00ffe7, #ff00ff);
+  border: none;
+  border-radius: 16px;
+  color: #0a0038;
+  font-weight: 700;
+  font-size: 1.3rem;
+  padding: 14px 0;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  box-shadow:
+    0 0 12px #ff00ff,
+    0 0 18px #00ffe7;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+/* Botão hover */
+button:hover {
+  box-shadow:
+    0 0 24px #ff00ff,
+    0 0 36px #00ffe7;
+  transform: scale(1.07);
+}
+
+/* Resultado da validação com borda neon rosa */
+.resultado {
+  margin-top: 32px;
+  padding: 16px;
+  background: #2d003b;
+  border: 2px solid #ff4ca8;
+  border-radius: 14px;
+  color: #ffb0d4;
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-align: center;
+  text-shadow: 0 0 5px #ff4ca8;
+  user-select: text;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador CPF/CNPJ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Validador de CPF / CNPJ</h1>
+
+        <form method="POST">
+            <label for="documento">Digite o CPF ou CNPJ:</label>
+            <input type="text" id="documento" name="documento" required>
+            <button type="submit">Validar</button>
+        </form>
+
+        {% if resultado %}
+            <p class="resultado">{{ resultado }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>
